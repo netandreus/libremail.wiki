@@ -9,6 +9,7 @@
 * **develop** - dev version
 * **issueXX** - XX feature branch
 * **injectable** - version of library, where all on_approval changes are applied and composer.json links refers to on_approval version of required libraries.
+* **packagist** - version, which pushed to packagist.org (folder ./sync -> netandreus/sync package)
 
 ### Features realized
 
