@@ -1,6 +1,7 @@
 # Forked version documentation
 
 [Workflow branches information](https://github.com/netandreus/libremail/wiki/Project-workflow-information)
+
 [Known bugs](https://github.com/netandreus/libremail/wiki/Known-bugs)
 
 ### Features realized
